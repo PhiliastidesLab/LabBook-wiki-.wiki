@@ -1,0 +1,1 @@
+Do not install Microsoft Office on the stim computer, because it interferes with Psychopy.
