@@ -9,3 +9,4 @@ When getting a computer in the department IT gives you credentials which are usu
 * Computer name is your Psych username, for me: ralitsaa-pc.psy.gla.ac.uk
 * Credentials. Only difference from instructions on the website is e.g. for my username: PSYCHOLOGY\ralitsaa, instead of campus\ralitsaa. And your password for the psych department credentials (supported by IT)
 
+* Make sure to select Off-campus use on Cisco, otherwise the local network connection may not work. 
