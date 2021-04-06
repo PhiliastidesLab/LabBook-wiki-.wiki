@@ -1,5 +1,3 @@
-# EEG setup {#EEG-setup}
-
 
 Steps in short:
 
