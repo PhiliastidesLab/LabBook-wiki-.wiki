@@ -1,4 +1,5 @@
-## For Windows image instructions click [here](https://github.com/PhiliastidesLab/LabBook-wiki-/blob/35272cbb5f13399799fca16f593ddb0f32e4b85e/gird_connect.png)
+### For Windows image instructions on how to connect to the grid click [here](https://github.com/PhiliastidesLab/LabBook-wiki-/blob/35272cbb5f13399799fca16f593ddb0f32e4b85e/gird_connect.png)
+
 
 1. Open terminal (on a mac) or a Putty session (on Windows: https://www.chiark.greenend.org.uk/~sgtatham/putty/)
 
@@ -10,8 +11,7 @@ Then password: password
 Then type vncserver 
 Make a new password.
 Verify the password 
-Use 
-https://www.tightvnc.com/download.php
+Use TightVNC download [here](https://www.tightvnc.com/download.php)
 
 3. Type ‘vncserver’ in the terminal window (Putty should now put up a terminal window on Windows as well)
 
