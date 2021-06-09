@@ -1,5 +1,8 @@
 ### For Windows image instructions on how to connect to the grid click [here](https://github.com/PhiliastidesLab/LabBook-wiki-/blob/35272cbb5f13399799fca16f593ddb0f32e4b85e/gird_connect.png)
 
+### Available nodes to be used in the grid can be monitored [here](http://ccn00.psy.gla.ac.uk/ganglia/).
+
+### More instructions and support can be found on the IT website [here](https://support.psy.gla.ac.uk/index.php/component/content/article/50-inst/grid/78-how-can-i-access-the-grid) (requires sign in with Psych-department credentials). 
 
 1. Open terminal (on a mac) or a Putty session (on Windows: https://www.chiark.greenend.org.uk/~sgtatham/putty/)
 
